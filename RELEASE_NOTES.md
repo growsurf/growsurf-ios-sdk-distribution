@@ -1,5 +1,9 @@
 # Release Notes
 
+## 0.10.7
+
+- If someone cannot sign up because of their state, the GrowSurf Window shows the message you set for your program.
+
 ## 0.10.6
 
 - `GrowSurfCampaignReward` adds optional `groupId`: the reward group the reward belongs to (`grp_…`), or `nil` for Default.
